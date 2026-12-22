@@ -162,7 +162,7 @@ jobs:
     # mutable :1 tag silently swapped NDKs under us once (its new
     # inline/bsdsocket.h broke the SocketBaseTags vararg macro) -- resolve
     # the digest of :1 and update here deliberately when upgrading.
-    container: ghcr.io/sidick/amiga-dev@sha256:a49b86f7386314afd7a81a792579c05a98f7d2076e06f113db15aab8bf0fdec7
+    container: ghcr.io/sidick/amiga-dev@sha256:bfd286c14e706e83926343d3893f6d6f7e567f72e411127f13d28adb8fec364a
     env:
       # Pin to an upstream Copperline release tag (verified locally against
       # this project's tests/run_nondist.sh before bumping -- see CLAUDE.md).
